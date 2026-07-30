@@ -2,12 +2,6 @@
 
 An interactive HR Analytics Dashboard built using Microsoft Power BI to analyze employee attrition, workforce demographics, department-wise performance, and salary trends.
 
-## Dashboard Preview
-
-![Dashboard](Images/dashboard.png)
-
----
-
 ## Project Overview
 
 This dashboard helps HR teams understand employee attrition by analyzing:
